@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#ece8dc"/>
+  <path d="M9 49h46M13 42c3-18 35-18 38 0" fill="none" stroke="#284e42" stroke-width="4"/>
+  <rect x="26" y="17" width="12" height="22" fill="#936a43" stroke="#60452f" stroke-width="2"/>
+  <text x="32" y="33" text-anchor="middle" font-family="serif" font-size="11" fill="#fff">議</text>
+</svg>

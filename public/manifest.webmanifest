@@ -1,0 +1,10 @@
+{
+  "name": "議事ひろい",
+  "short_name": "議事ひろい",
+  "description": "ことばから国会の発言を拾う会議録検索",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ece8dc",
+  "theme_color": "#ece8dc",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

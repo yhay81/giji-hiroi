@@ -1,0 +1,29 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "giji-hiroi",
+  "main": "src/worker.tsx",
+  "compatibility_date": "2026-07-29",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "giji-hiroi.yhay81.com",
+      "custom_domain": true,
+    },
+  ],
+  "triggers": { "crons": ["27 20 * * *"] },
+  "observability": { "enabled": true },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "giji-hiroi",
+      "database_id": "b745c61f-35bc-4c82-9642-a161fdadf8d3",
+      "migrations_dir": "migrations",
+    },
+  ],
+  "durable_objects": {
+    "bindings": [{ "name": "NDL_GATE", "class_name": "NdlGate" }],
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["NdlGate"] }],
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+}
